@@ -1,0 +1,70 @@
+.lreg-container {
+  background: linear-gradient(135deg, #f3e7fe 60%, #e1bee7 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 0;
+}
+
+.lreg-form {
+  background: linear-gradient(120deg, #f8f0fc 70%, #e1bee7 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(156,39,176,0.18);
+  padding: 36px 28px;
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border: 1.5px solid #ce93d8;
+}
+
+.lreg-title {
+  text-align: center;
+  color: #8e24aa;
+  margin-bottom: 12px;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.lreg-form input,
+.lreg-form select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #ce93d8;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+  background: #f3e7fe;
+}
+
+.lreg-form input:focus,
+.lreg-form select:focus {
+  border: 1.5px solid #8e24aa;
+  background: #ede7f6;
+}
+
+.lreg-label {
+  font-size: 1rem;
+  color: #8e24aa;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.lreg-btn {
+  background: linear-gradient(90deg, #8e24aa 60%, #ce93d8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(156,39,176,0.13);
+  transition: box-shadow 0.2s;
+}
+
+.lreg-btn:hover {
+  box-shadow: 0 8px 32px rgba(156,39,176,0.18);
+}
